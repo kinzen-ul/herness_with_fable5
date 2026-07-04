@@ -83,9 +83,10 @@ M規模ではこのチェックを自分で行う。L規模では新鮮なコン
 
 ## 参照ドキュメント
 
-必要になったときに読む(常時読む必要はない):
+必要になったときに読む(常時読む必要はない)。各ドメインは同一構成: `process.md`(詳細プロセス)/ `rules.md`(実行ルール)/ `quality-gates.md`(品質ゲート)/ ドメイン固有カタログ。
 
-- `docs/coding-principles.md` — コーディング品質基準の詳細
-- `docs/writing-principles.md` — 文章・資料の品質基準の詳細
-- `docs/design-principles.md` — ビジュアルデザインの具体的ルーブリック
+- `docs/coding/` — コーディング(カタログ: `debugging.md` 根本原因分析プレイブック。**エラー・バグ対処時は必ず読む**)
+- `docs/analysis/` — 分析(カタログ: `pitfalls.md` バイアス・誤謬カタログ。反証パスで必ず読む)
+- `docs/writing/` — 資料作成(カタログ: `templates.md` 資料タイプ別テンプレ)
+- `docs/design/` — ビジュアルデザイン(カタログ: `patterns.md` 成果物タイプ別の型)
 - `docs/harness-design.md` — このハーネス自体の設計意図(改修時に読む)
