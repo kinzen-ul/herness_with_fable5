@@ -31,8 +31,8 @@ description: コーディングタスク用のハーネス。機能追加・バ�
 
 - **小さく作って小さく検証する。** 全部書いてから初めて動かす、をしない。動く状態を保ったまま積み上げる
 - 規約準拠の確認: 既存コードのコメント密度・命名・イディオムに合わせる。差分は依頼を満たす最小限にし、無関係なリファクタを混ぜない
-- 詳細な品質基準は `docs/coding/rules.md` に従う
-- **UI・画面・グラフなど見た目を持つ成果物**を作る場合は `docs/design/rules.md` のルーブリックと `docs/design/patterns.md` の型に従い、実際に描画(起動・スクリーンショット・レンダリング)して確認し、`docs/design/quality-gates.md` の G2/G3 を通す
+- 詳細な品質基準は `docs/agent-base-context/coding/rules.md` に従う
+- **UI・画面・グラフなど見た目を持つ成果物**を作る場合は `docs/agent-base-context/design/rules.md` のルーブリックと `docs/agent-base-context/design/patterns.md` の型に従い、実際に描画(起動・スクリーンショット・レンダリング)して確認し、`docs/agent-base-context/design/quality-gates.md` の G2/G3 を通す
 - L規模では `WORKPLAN.md` のフェーズ状態を更新しながら進める
 
 ## 5. 検証する(「テストが通った」で止まらない)
@@ -58,7 +58,7 @@ description: コーディングタスク用のハーネス。機能追加・バ�
 
 ## 深掘り資料(M/L規模では該当フェーズで読む)
 
-- `docs/coding/process.md` — 各ステップの具体手順(タスクタイプ判定、調査・設計・実装の詳細)
-- `docs/coding/rules.md` — コード品質の実行ルール
-- `docs/coding/quality-gates.md` — 着手前・コミット前・完了前の品質ゲート(G1〜G3)
-- `docs/coding/debugging.md` — **バグ修正・エラー対処では必ず開く。** 根本原因分析プレイブック
+- `docs/agent-base-context/coding/process.md` — 各ステップの具体手順(タスクタイプ判定、調査・設計・実装の詳細)
+- `docs/agent-base-context/coding/rules.md` — コード品質の実行ルール
+- `docs/agent-base-context/coding/quality-gates.md` — 着手前・コミット前・完了前の品質ゲート(G1〜G3)
+- `docs/agent-base-context/coding/debugging.md` — **バグ修正・エラー対処では必ず開く。** 根本原因分析プレイブック

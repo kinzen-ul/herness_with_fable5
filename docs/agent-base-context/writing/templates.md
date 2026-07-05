@@ -2,7 +2,7 @@
 
 構成をゼロから発明しない。型から始め、読者と目的に合わせて崩す。各セクションの後の一文が「書き方の指示」。
 関連: [process.md](process.md) / [rules.md](rules.md) / [quality-gates.md](quality-gates.md)
-スライドの場合のレイアウトは docs/design/patterns.md(A: 意思決定者向けスライド)を併用する。
+スライドの場合のレイアウトは docs/agent-base-context/design/patterns.md(A: 意思決定者向けスライド)を併用する。
 
 ## A. 提案書(何かを承認・採択してもらう)
 
@@ -23,7 +23,7 @@
 5. **限界と前提** — 読者の判断に影響するものだけ
 6. **付録** — 手法、詳細集計、データの出所、再現手順
 
-分析の中身の品質は docs/analysis/ に従う。このテンプレは「伝え方」を担当する。
+分析の中身の品質は docs/agent-base-context/analysis/ に従う。このテンプレは「伝え方」を担当する。
 
 ## C. 技術設計書(実装前の合意形成)
 

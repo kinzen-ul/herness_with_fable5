@@ -26,7 +26,7 @@ description: 資料作成タスク用のハーネス。報告書、提案書、�
 
 ## 3. 執筆する
 
-`docs/writing/rules.md` の基準に従う。構成は `docs/writing/templates.md` の資料タイプ別テンプレから型を選ぶ。特に:
+`docs/agent-base-context/writing/rules.md` の基準に従う。構成は `docs/agent-base-context/writing/templates.md` の資料タイプ別テンプレから型を選ぶ。特に:
 
 - 結論を先に、根拠を後に(全セクションで)
 - 1段落1主張。1スライド1メッセージ(スライドのタイトルはメッセージ文にする。「売上推移」ではなく「売上は3期連続で減少している」)
@@ -36,13 +36,13 @@ description: 資料作成タスク用のハーネス。報告書、提案書、�
 
 ## 4. デザインする
 
-見た目は装飾ではなく情報伝達の一部である。`docs/design/rules.md` のルーブリックに従う。最低限:
+見た目は装飾ではなく情報伝達の一部である。`docs/agent-base-context/design/rules.md` のルーブリックに従う。最低限:
 
 - 階層(タイトル→見出し→本文)がサイズ・太さで一目で分かる
 - 色は「ベース(無彩色)+アクセント1色」から始める。色数を増やすのは意味の区別が必要なときだけ
 - 余白・字間・揃えを全ページで一貫させる。スペーシングは 4/8px の倍数
 - 図解できる関係(比較、推移、構造、フロー)を箇条書きで済ませない
-- グラフの配色・HTML資料の詳細ルールも `docs/design/rules.md`(§5, §6)にある。環境に `artifact-design` / `dataviz` スキルがあれば併用する
+- グラフの配色・HTML資料の詳細ルールも `docs/agent-base-context/design/rules.md`(§5, §6)にある。環境に `artifact-design` / `dataviz` スキルがあれば併用する
 
 ## 5. 読者視点レビュー(必須)
 
@@ -62,8 +62,8 @@ L規模(資料一式・重要な提案書)では、`doc-reviewer` サブエー�
 
 ## 深掘り資料(M/L規模では該当フェーズで読む)
 
-- `docs/writing/process.md` — メッセージ設計・執筆・推敲の具体手順
-- `docs/writing/rules.md` — 文章の実行ルール(構造、曖昧語禁止、完了報告の型)
-- `docs/writing/templates.md` — **執筆前に必ず開く。** 提案書・報告書・設計書・議事メモ等の構成テンプレ
-- `docs/writing/quality-gates.md` — 執筆前・執筆後・完了前の品質ゲート(G1〜G3)
-- 見た目・レイアウトは `docs/design/`(process / rules / patterns / quality-gates)
+- `docs/agent-base-context/writing/process.md` — メッセージ設計・執筆・推敲の具体手順
+- `docs/agent-base-context/writing/rules.md` — 文章の実行ルール(構造、曖昧語禁止、完了報告の型)
+- `docs/agent-base-context/writing/templates.md` — **執筆前に必ず開く。** 提案書・報告書・設計書・議事メモ等の構成テンプレ
+- `docs/agent-base-context/writing/quality-gates.md` — 執筆前・執筆後・完了前の品質ゲート(G1〜G3)
+- 見た目・レイアウトは `docs/agent-base-context/design/`(process / rules / patterns / quality-gates)

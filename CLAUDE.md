@@ -85,8 +85,8 @@ M規模ではこのチェックを自分で行う。L規模では新鮮なコン
 
 必要になったときに読む(常時読む必要はない)。各ドメインは同一構成: `process.md`(詳細プロセス)/ `rules.md`(実行ルール)/ `quality-gates.md`(品質ゲート)/ ドメイン固有カタログ。
 
-- `docs/coding/` — コーディング(カタログ: `debugging.md` 根本原因分析プレイブック。**エラー・バグ対処時は必ず読む**)
-- `docs/analysis/` — 分析(カタログ: `pitfalls.md` バイアス・誤謬カタログ。反証パスで必ず読む)
-- `docs/writing/` — 資料作成(カタログ: `templates.md` 資料タイプ別テンプレ)
-- `docs/design/` — ビジュアルデザイン(カタログ: `patterns.md` 成果物タイプ別の型)
-- `docs/harness-design.md` — このハーネス自体の設計意図(改修時に読む)
+- `docs/agent-base-context/coding/` — コーディング(カタログ: `debugging.md` 根本原因分析プレイブック。**エラー・バグ対処時は必ず読む**)
+- `docs/agent-base-context/analysis/` — 分析(カタログ: `pitfalls.md` バイアス・誤謬カタログ。反証パスで必ず読む)
+- `docs/agent-base-context/writing/` — 資料作成(カタログ: `templates.md` 資料タイプ別テンプレ)
+- `docs/agent-base-context/design/` — ビジュアルデザイン(カタログ: `patterns.md` 成果物タイプ別の型)
+- `docs/agent-base-context/harness-design.md` — このハーネス自体の設計意図(改修時に読む)
