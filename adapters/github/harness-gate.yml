@@ -1,0 +1,27 @@
+# 検証ゲート: PR 本文に「検証」セクションが実質的な内容つきで存在することを必須化する。
+# どのコーディングエージェント(または人間)が作った PR でも、成果物側で品質報告を強制する。
+# 導入先: .github/workflows/harness-gate.yml
+name: harness-gate
+on:
+  pull_request:
+    types: [opened, edited, synchronize, reopened]
+
+jobs:
+  verify-section:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: PR本文の「検証」セクションを確認
+        env:
+          PR_BODY: ${{ github.event.pull_request.body }}
+        run: |
+          # 「## 検証」見出しが存在し、次の見出しまでの間にコメント以外の実テキストがあること
+          section=$(printf '%s\n' "$PR_BODY" | awk '/^##[[:space:]]*検証/{f=1;next} /^##[[:space:]]/{f=0} f')
+          content=$(printf '%s\n' "$section" | sed 's/<!--.*-->//g' | tr -d '[:space:]')
+          if [ -z "$content" ]; then
+            echo '::error::PR 本文に「## 検証」セクション(実施した検証の内容)が必要です。'
+            echo '実行したコマンドと結果、または「未検証: 理由」を記載してください。'
+            exit 1
+          fi
+          echo "検証セクションを確認: OK"
