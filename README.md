@@ -18,6 +18,8 @@ docs/                         深掘り資料。全ドメイン同一構成:
     <カタログ>                  debugging.md / pitfalls.md / templates.md / patterns.md
   harness-design.md           ハーネス自体の設計意図と改修ガイド
 .claude/                      Claude Code 用実装(スキル3本・サブエージェント3体・Stopフック)
+.agents/skills/               クロスツールの Agent Skills(Codex 等が読む収束パス。.claude/skills から機械生成)
+.github/copilot-instructions.md  旧 Copilot 用アダプタの実配置(本リポジトリを直接使う場合に有効)
 adapters/
   copilot/                    旧 Copilot 用 .github/copilot-instructions.md(新版は AGENTS.md を直接読む)
   devin/                      Devin の Knowledge に登録するテキスト
@@ -53,7 +55,7 @@ bash /path/to/herness_with_fable5/tools/install.sh \
 ```
 
 - `AGENTS.md` がルートに、深掘り資料が **`docs/agent-harness/`** に置かれる(案件のドキュメントと親ディレクトリで分離)
-- `--claude`: `.claude/`(スキル・エージェント・フック)も導入。`--copilot`: 旧 Copilot 用アダプタ。`--ci`: PR テンプレ + 検証ゲート Actions
+- `--claude`: `.claude/`(スキル・エージェント・フック)も導入。`--skills`: クロスツール Agent Skills(`.agents/skills/`)。`--copilot`: 旧 Copilot 用アダプタ。`--ci`: PR テンプレ + 検証ゲート Actions
 - 更新: 同コマンドに `--update` を付けて再実行
 
 ### 方法C: git submodule

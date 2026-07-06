@@ -50,5 +50,14 @@ for d in .claude/skills/*/; do
   rewrite < "${d}SKILL.md" > ".apm/skills/${name}/SKILL.md"
 done
 
+# 4) クロスツールのスキル置き場 .agents/skills/(Codex 等が読む収束パス)。
+#    本リポジトリを直接クローンして使うエージェント向けなので、docs/ 参照は書き換えない
+rm -rf .agents
+for d in .claude/skills/*/; do
+  name="$(basename "$d")"
+  mkdir -p ".agents/skills/${name}"
+  cp "${d}SKILL.md" ".agents/skills/${name}/SKILL.md"
+done
+
 echo "生成完了:"
-find .apm -type f | sort
+find .apm .agents -type f | sort

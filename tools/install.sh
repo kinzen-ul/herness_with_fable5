@@ -15,18 +15,20 @@
 # オプション:
 #   --dest <dir>      深掘り資料の配置先。copy: docs/agent-harness / submodule: agent-harness
 #   --claude          .claude/(スキル・エージェント・フック)も導入する(Claude Code 用)
+#   --skills          .agents/skills/(クロスツールの Agent Skills。Codex 等が読む)も導入する
 #   --copilot         .github/copilot-instructions.md を生成する(AGENTS.md 非対応の旧 Copilot 用)
 #   --ci              PR テンプレートと検証ゲート用 GitHub Actions を導入する
 #   --update          再導入(copy: 上書きコピー / submodule: リモート追従)
 set -euo pipefail
 
-MODE="copy"; SOURCE=""; DEST=""; WITH_CLAUDE=0; WITH_COPILOT=0; WITH_CI=0; UPDATE=0
+MODE="copy"; SOURCE=""; DEST=""; WITH_CLAUDE=0; WITH_SKILLS=0; WITH_COPILOT=0; WITH_CI=0; UPDATE=0
 while [ $# -gt 0 ]; do
   case "$1" in
     --mode) MODE="$2"; shift 2;;
     --source) SOURCE="$2"; shift 2;;
     --dest) DEST="$2"; shift 2;;
     --claude) WITH_CLAUDE=1; shift;;
+    --skills) WITH_SKILLS=1; shift;;
     --copilot) WITH_COPILOT=1; shift;;
     --ci) WITH_CI=1; shift;;
     --update) UPDATE=1; shift;;
@@ -102,6 +104,16 @@ if [ "$WITH_CLAUDE" -eq 1 ]; then
   done
   chmod +x .claude/hooks/*.sh 2>/dev/null || true
   echo ".claude/(スキル・エージェント・フック)を導入した"
+fi
+
+if [ "$WITH_SKILLS" -eq 1 ]; then
+  mkdir -p .agents
+  cp -r "$SRC_ROOT/.agents/." .agents/
+  PREFIX="${DEST}/"; [ "$MODE" = submodule ] && PREFIX="${DEST}/docs/"
+  find .agents -name '*.md' | while IFS= read -r f; do
+    sed_inplace "$f" -e "s|\`docs/|\`${PREFIX}|g" -e "s|(docs/|(${PREFIX}|g" -e "s| docs/| ${PREFIX}|g"
+  done
+  echo ".agents/skills/(クロスツール Agent Skills)を導入した"
 fi
 
 if [ "$WITH_COPILOT" -eq 1 ]; then
