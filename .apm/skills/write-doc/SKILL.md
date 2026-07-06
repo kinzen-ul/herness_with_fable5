@@ -36,7 +36,7 @@ description: 資料作成タスク用のハーネス。報告書、提案書、�
 
 ## 4. デザインする
 
-見た目は装飾ではなく情報伝達の一部である。`apm_modules/kinzen-ul/herness_with_fable5/docs/design/rules.md` のルーブリックに従う。最低限:
+見た目は装飾ではなく情報伝達の一部である。`apm_modules/kinzen-ul/herness_with_fable5/docs/design/rules.md` のルーブリックに従う。**高密度スライドの指定(「モリモリ」「コンサル風」「1枚に凝縮」等)があるときは `apm_modules/kinzen-ul/herness_with_fable5/docs/design/patterns.md` の A2(高密度エンプラスライド)型を使う。** 最低限:
 
 - 階層(タイトル→見出し→本文)がサイズ・太さで一目で分かる
 - 色は「ベース(無彩色)+アクセント1色」から始める。色数を増やすのは意味の区別が必要なときだけ
