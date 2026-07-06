@@ -1,0 +1,19 @@
+name: herness-with-fable5
+version: 1.1.0
+description: >-
+  コーディングエージェント(Claude Code / Devin / Copilot / Cursor 等)の作業品質を
+  上位モデル並みに引き上げる行動憲章・プロセス・品質ゲート一式。
+  インストールすると憲章が AGENTS.md にコンパイルされ、深掘り資料は
+  apm_modules/kinzen-ul/herness_with_fable5/docs/ から参照される。
+author: ULS Consulting
+
+# targets を指定しない = リポジトリ内に存在するハーネス(.claude/ .github/ 等)を自動検出
+# targets:
+#   - copilot
+#   - claude
+
+dependencies:
+  apm: []
+  mcp: []
+includes: auto
+scripts: {}
