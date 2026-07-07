@@ -27,6 +27,7 @@ adapters/
 tools/
   install.sh                  copy / submodule 導入スクリプト
   build-apm.sh                .apm/ プリミティブの再生成(正本を編集したら実行)
+  slidekit/                   PPTX スライドのスクリプト生成キット(部品 + パターン + 実例)
 ```
 
 ## 作業リポジトリへの導入
