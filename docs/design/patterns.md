@@ -1,7 +1,9 @@
 # デザイン: 成果物タイプ別パターン集
 
 よく作る成果物の「型」。ゼロから構成を発明せず、型から始めて必要な分だけ崩す。
-関連: [process.md](process.md) / [rules.md](rules.md) / [quality-gates.md](quality-gates.md)
+関連: [process.md](process.md) / [rules.md](rules.md) / [quality-gates.md](quality-gates.md) / [slide-scripting.md](slide-scripting.md)(スライドをコード生成する方法論)
+
+> **PPTX スライド(A / A2)は `tools/slidekit/` の部品ライブラリで機械生成できる。** レイアウト・整列・配色をコードが保証し、内容(CONTENT)だけを書けば型どおりの品質が出る。手順と思考法は [slide-scripting.md](slide-scripting.md)。
 
 ## A. 意思決定者向けスライド(提案・報告)
 

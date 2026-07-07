@@ -43,6 +43,7 @@ description: 資料作成タスク用のハーネス。報告書、提案書、�
 - 余白・字間・揃えを全ページで一貫させる。スペーシングは 4/8px の倍数
 - 図解できる関係(比較、推移、構造、フロー)を箇条書きで済ませない
 - グラフの配色・HTML資料の詳細ルールも `apm_modules/kinzen-ul/herness_with_fable5/docs/design/rules.md`(§5, §6)にある。環境に `artifact-design` / `dataviz` スキルがあれば併用する
+- **PPTX スライドは `tools/slidekit/` で機械生成できる**(A/A2型)。手で座標を置かず、examples/ をコピーして CONTENT を差し替える。手順・思考法は `apm_modules/kinzen-ul/herness_with_fable5/docs/design/slide-scripting.md`。生成後は必ずレンダリングして目視検証する
 
 ## 5. 読者視点レビュー(必須)
 
